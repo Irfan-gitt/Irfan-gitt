@@ -94,7 +94,7 @@ Conversational agent that actually remembers you — not just this session, but 
 ## 📫 Let's Connect
 
 <p>
-  <a href="https://www.linkedin.com/in/www.linkedin.com/in/irfan-s-1ab772354"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/irfan-s-1ab772354/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:irfan.thenoor@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
