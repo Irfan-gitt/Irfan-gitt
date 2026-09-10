@@ -98,6 +98,7 @@ Conversational agent that actually remembers you — not just this session, but 
   <a href="mailto:irfan.thenoor@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
+mail : irfan.thenoor@gmail.com
 ---
 
 *"I didn't study computer science. I just kept building until things worked."*
