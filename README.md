@@ -1,4 +1,5 @@
-<h1 align="center">Hi, I'm Irfan 👋</h1>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:238636&height=190&section=header&text=Irfan&fontColor=ffffff&fontSize=60&animation=fadeIn" width="100%" alt="Irfan" /></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=3FB950&center=true&vCenter=true&width=650&lines=GenAI+Developer;Building+AI+Agents+and+RAG+Systems;Python+%7C+Backend+Engineering" alt="GenAI Developer" /></p>
 <p align="center"><b>GenAI Developer · Python Backend · Agentic AI</b></p>
 <p align="center">Building intelligent systems that retrieve, reason and act.</p>
 
@@ -49,6 +50,16 @@ I'm a self-taught developer from Kerala, India, focused on building AI applicati
 - [Introduction to Model Context Protocol](https://verify.skilljar.com/c/57nzcavm5bsw) — Anthropic Education
 - Hugging Face Agents Course
 
+## Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Irfan-gitt&theme=github-compact&hide_border=true&area=true&color=3fb950&line=3fb950&point=ffffff" width="100%" alt="GitHub contribution activity graph" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/238636/Irfan-gitt" width="100%" alt="GitHub green contribution calendar" />
+</p>
+
 ## GitHub Stats
 
 <p align="center">
@@ -59,3 +70,5 @@ I'm a self-taught developer from Kerala, India, focused on building AI applicati
 ---
 
 <p align="center"><i>Learn by building. Build with curiosity.</i></p>
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:238636&height=100&section=footer" width="100%" alt="" /></p>
