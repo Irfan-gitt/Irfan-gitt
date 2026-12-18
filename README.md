@@ -31,14 +31,17 @@ class Irfan:
 
 **What I work on:** Hybrid retrieval · Agent orchestration · Memory · Guardrails · Tool integration
 
-## ◈ Things I have built
+## ◈ My toolkit
 
-| Project | Description |
-| :--- | :--- |
-| [Enterprise RAG](https://github.com/Irfan-gitt/Enterprise-RAG-System-RBAC-) | Internal document assistant with role-based access, hybrid retrieval, reranking and guardrails. |
-| [TARZ](https://github.com/Irfan-gitt/Tarz-Ai-assistant) | Desktop AI agent with screen understanding and computer interaction. |
-| [Cosmos AI](https://github.com/Irfan-gitt/Stargazing-Tool-Cosmos-AI-) | Interactive astronomy assistant using smartphone sensors and real-time sky visualization. |
-| [AI Assistant](https://github.com/Irfan-gitt/Rag-Chatbot) | Conversational assistant with web search, streaming and persistent memory. |
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,docker,git&theme=dark" alt="Python, FastAPI, PostgreSQL, Docker, Git" />
+  <br/><br/>
+  <img src="https://img.shields.io/badge/LangChain-cba6f7?style=for-the-badge&logo=langchain&logoColor=11111b" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-89dceb?style=for-the-badge" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/ChromaDB-f5c2e7?style=for-the-badge" alt="ChromaDB" />
+  <img src="https://img.shields.io/badge/Qdrant-f38ba8?style=for-the-badge" alt="Qdrant" />
+  <img src="https://img.shields.io/badge/MCP-89b4fa?style=for-the-badge" alt="MCP" />
+</div>
 
 ## ◈ Learning & certifications
 
