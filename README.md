@@ -18,18 +18,7 @@ class Irfan:
     motto = "Just building stuffs with a cause "
 ```
 
-## ◈ My toolkit
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,git&theme=dark" alt="Python, FastAPI, Git" />
-  <br/><br/>
-  <img src="https://img.shields.io/badge/LangChain-cba6f7?style=for-the-badge&logo=langchain&logoColor=11111b" alt="LangChain" />
-  <img src="https://img.shields.io/badge/LangGraph-89dceb?style=for-the-badge" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/ChromaDB-f5c2e7?style=for-the-badge" alt="ChromaDB" />
-  <img src="https://img.shields.io/badge/MCP-89b4fa?style=for-the-badge" alt="MCP" />
-</div>
-
-**What I work on:** Hybrid retrieval · Agent orchestration · Memory · Guardrails · Tool integration
 
 ## ◈ My toolkit
 
