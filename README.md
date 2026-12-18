@@ -12,10 +12,10 @@ I'm Irfan, a self-taught GenAI developer from Kerala, India. I build Python back
 
 ```python
 class Irfan:
-    focus = ["Agentic AI", "RAG", "Backend engineering"]
+    focus = ["Agentic AI", "RAG", "Backend engineering", "AI Development"]
     exploring = ["Tool calling", "MCP", "AI evaluation"]
-    interests = ["Astronomy", "Space technology"]
-    motto = "What if this existed?"
+    interests = ["Agentic workflows", "Make curious projects"]
+    motto = "Just building stuffs with a cause "
 ```
 
 ## ◈ My toolkit
